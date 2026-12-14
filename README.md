@@ -6,3 +6,4 @@ Bu günlükte derslerde ve kendi çalışmalarımda öğrendiğim konulara yer v
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 14.12.2026 | Static Yerel Degiskenler | [static-degisken.md](cpp/static-degisken.md) |
